@@ -9,7 +9,7 @@ namespace Курс_Git
     internal class Class1
     {
         public Class1() { }
-        //Add logic for books
+        //f
 
     }
 }
