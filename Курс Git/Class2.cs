@@ -9,5 +9,7 @@ namespace Курс_Git
     internal class Class2
     {
         public string Name { get; set; }
+
+        //s.kvnjslkidjfvn;kasdjv;
     }
 }
