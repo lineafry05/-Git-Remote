@@ -10,5 +10,6 @@ namespace Курс_Git
     {
         public Class3() { }
         //3465675676
+
     }
 }
