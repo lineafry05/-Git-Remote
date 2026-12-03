@@ -9,6 +9,6 @@ namespace Курс_Git
     internal class Class3
     {
         public Class3() { }
-        public Class3(string name) { }
+
     }
 }
