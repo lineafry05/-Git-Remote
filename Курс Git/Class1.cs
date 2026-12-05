@@ -11,6 +11,7 @@ namespace Курс_Git
         public Class1() { }
         //f
 
+        //1
         //2
     }
 }
